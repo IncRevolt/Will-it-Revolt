@@ -1,5 +1,7 @@
 # Will It Revolt?
 
+**Version:** 1.0.0
+
 A tiny, read-only checker that tells you whether a Windows PC is a good
 candidate for the **RR Turbo** Classic Hardware Recovery Kit from
 [Renewable Revolt](https://renewablerevolt.org) — a veteran-owned 501(c)(3)
